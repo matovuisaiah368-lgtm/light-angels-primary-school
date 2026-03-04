@@ -1,19 +1,134 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Light Angels Primary School</title>
+
+    <!-- Styling -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f9;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #4CAF50;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #4CAF50;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #555;
+            max-width: 700px;
+            margin: 0 auto 20px auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        /* Button Style */
+        .btn {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
 </head>
+
 <body>
+    <!-- Logo -->
+    <img src="logo.png" alt="Light Angels Logo" width="150" style="display:block; margin:auto; margin-top:20px;">
 
-    <h1>Welcome to Light Angels Primary School</h1>
-    <p>Providing Quality Education for a Brighter Future.</p>
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <h2>About Us</h2>
-    <p>Light Angels Primary School is committed to academic excellence, discipline, and moral development.</p>
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to Light Angels Primary School</h1>
+        <p>Providing Quality Education for a Brighter Future.</p>
+        <a href="#admissions" class="btn">Enroll Now</a>
+    </section>
 
-    <h2>Contact Us</h2>
-    <p>Email: lightangels@gmail.com</p>
-    <p>Phone: +256 XXX XXX XXX</p>
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Light Angels Primary School is committed to academic excellence, discipline, and moral development.  
+        Our students learn in a safe and nurturing environment that encourages growth and creativity.</p>
+    </section>
 
+    <!-- Admissions Section -->
+    <section id="admissions">
+        <h2>Admissions</h2>
+        <p>We welcome students from all backgrounds. Join us to give your child the best start in life.  
+        Contact our admissions office to learn more about enrollment and school fees.</p>
+        <a href="#contact" class="btn">Contact Admissions</a>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: lightangels@gmail.com</p>
+        <p>Phone: +256 XXX XXX XXX</p>
+        <p>Address: Kampala, Uganda</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Light Angels Primary School. All rights reserved.
+    </footer>
 </body>
 </html>
